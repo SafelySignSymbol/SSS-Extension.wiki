@@ -6,4 +6,4 @@ JP
 EN
 
 Type : string
-Discription : You can get the address of the active account.
+Description : You can get the address of the active account.
