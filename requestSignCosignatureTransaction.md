@@ -6,6 +6,6 @@ JP
 
 EN
 
-Signature ： transaction: Transaction => void
+Signature ： () => Promise<SignedTransaction>
 
 Description ： Cosign aggregate bonded transactions registered in SSS
