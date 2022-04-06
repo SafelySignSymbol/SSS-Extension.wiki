@@ -1,6 +1,6 @@
 Welcome to the SSS-Extension wiki!
 
-[https://chrome.google.com/webstore/detail/sss-extension/llildiojemakefgnhhkmiiffonembcan]
+[Chrome WebStore (SSS Extension)](https://chrome.google.com/webstore/detail/sss-extension/llildiojemakefgnhhkmiiffonembcan)
 
 # SSS オブジェクトが提供する機能
 
