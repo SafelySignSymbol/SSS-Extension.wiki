@@ -7,4 +7,5 @@ JP
 EN
 
 Type ： string
+
 Description ： You can get the address of the active account.
