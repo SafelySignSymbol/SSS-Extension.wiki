@@ -1,6 +1,7 @@
 JP
 
 シグネチャ :  () => Promise<SignedTransaction>
+
 説明 ： SSSに登録されたアグリゲートボンデッドトランザクションへ連署名する
 
 EN
