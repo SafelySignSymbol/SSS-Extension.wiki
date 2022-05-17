@@ -1,7 +1,8 @@
 Welcome to the SSS-Extension wiki!
 
 [Chrome WebStore (SSS Extension)](https://chrome.google.com/webstore/detail/sss-extension/llildiojemakefgnhhkmiiffonembcan)
-[[Applications]]
+
+SSS Extension を使用できるアプリケーションリンク -> [[Applications]]
 # SSS オブジェクトが提供する機能
 
 ## プロパティ Property
