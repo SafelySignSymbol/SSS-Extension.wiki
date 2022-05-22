@@ -1,5 +1,6 @@
 # SSS Object
 - [[SSS Object]]
 
-# SettingGuide
+# Guide
 - [[Setting-Guide]]
+- [[Page-Guide]]
