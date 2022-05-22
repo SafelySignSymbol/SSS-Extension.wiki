@@ -8,15 +8,15 @@ SSS Extension を使用できるアプリケーションリンク -> [[Applicati
 - [[Setting-Guide]]
 - [[Page Guide]]
 
-# SSS オブジェクトが提供する機能
+# SSS Developers Guide
 
-## プロパティ Property
+## SSS Objectのプロパティ Property
 - [[activeAddress]]
 - [[activeNetworkType]]
 - [[activePublicKey]]
 
 
-## メソッド Method
+## SSS Objectのメソッド Method
 - [[setTransaction]]
 - [[requestSign]]
 - [[requestSignCosignatureTransaction]]
