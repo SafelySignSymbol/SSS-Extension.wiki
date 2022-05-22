@@ -2,4 +2,4 @@
 - [[SSS Object]]
 
 # SettingGuide
-- [[SettingGuide]]
+- [[Setting-Guide]]
