@@ -1,11 +1,5 @@
-## プロパティ Property
-- [[activeAddress]]
-- [[activeNetworkType]]
-- [[activePublicKey]]
+# SSS Object
+- [[SSS Object]]
 
-
-## メソッド Method
-- [[setTransaction]]
-- [[requestSign]]
-- [[requestSignCosignatureTransaction]]
-- [[requestSignWithCosignatories]]
+# SettingGuide
+- [[SettingGuide]]
