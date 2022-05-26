@@ -12,6 +12,7 @@ SSS Extension を使用できるアプリケーションリンク -> [[Applicati
 
 ## SSS Objectのプロパティ Property
 - [[activeAddress]]
+- [[activeName]]
 - [[activeNetworkType]]
 - [[activePublicKey]]
 
